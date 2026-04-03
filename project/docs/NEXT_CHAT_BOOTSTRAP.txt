@@ -1,0 +1,28 @@
+# NEXT CHAT BOOTSTRAP — v33
+
+Read in this order:
+1. `docs/PROJECT_HANDOFF_STAGE1.md`
+2. `docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1.md`
+3. `docs/DECISION_LOG_AND_ROUTE_CHANGES_STAGE1.md`
+4. `docs/BACKUP_AND_REJECTED_PATHS_STAGE1.md`
+5. `docs/GLOBAL_OVERVIEW_APPENDIX.md`
+6. `docs/READOUT_GOVERNANCE_AND_ANTI_PATCH_ILLUSION_STAGE1.md`
+7. latest reports:
+   - `outputs/stage1_global_overview_farther_scale_n224_sign_aware_gate_fallback_candidate/STAGE1_GLOBAL_OVERVIEW_FARTHER_SCALE_N224_SIGN_AWARE_GATE_FALLBACK_CANDIDATE_REPORT.md`
+   - `outputs/stage1_global_overview_farther_scale_n224_harder_nuisance_sign_aware_gate_fallback_candidate/STAGE1_GLOBAL_OVERVIEW_FARTHER_SCALE_N224_HARDER_NUISANCE_SIGN_AWARE_GATE_FALLBACK_CANDIDATE_REPORT.md`
+
+Current authoritative status:
+- Mainline architecture: **overview-first**
+- Current farther-scale separator: **fixed bidirectional rotation separator**
+- Current farther-scale fallback status:
+  - a clean repair does **not** exist inside the five-key gate family alone
+  - a **seen-scale-only sign-aware fallback** now survives both the N224 standard seed-expansion panel and the first N224 harder unseen-nuisance panel
+- Local rescue remains comparison-only.
+- Probe-informed rescue remains demoted.
+- The project should not currently claim unrestricted all-scale semantic recoverability. In practice we are validating controlled recoverability under explicit panel constraints, with broader Φ claims deferred until sample coverage grows.
+
+Immediate next task:
+- Do **N224 harder unseen-nuisance seed expansion** for the sign-aware fallback.
+- Do not change the overview-first mainline yet.
+- Do not change the farther-scale bidirectional rotation separator yet.
+- Do not over-promote the sign-aware fallback until it survives broader harder nuisance coverage.

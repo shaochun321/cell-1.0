@@ -1,0 +1,20 @@
+{
+  "version": "v33",
+  "mainline_architecture": "overview-first",
+  "current_farther_scale_separator": "fixed bidirectional rotation separator",
+  "current_controlled_fallback": "seen-scale-only sign-aware fallback candidate surviving N224 standard seed expansion and first harder unseen-nuisance panel",
+  "next_authoritative_task": "N224 harder unseen-nuisance seed expansion for the sign-aware fallback",
+  "artifacts": [
+    "docs/PROJECT_HANDOFF_STAGE1.md",
+    "docs/NEXT_CHAT_BOOTSTRAP.txt",
+    "docs/PHILOSOPHY_AND_DEFINITIONS_STAGE1.md",
+    "docs/DECISION_LOG_AND_ROUTE_CHANGES_STAGE1.md",
+    "docs/BACKUP_AND_REJECTED_PATHS_STAGE1.md",
+    "docs/GLOBAL_OVERVIEW_APPENDIX.md",
+    "docs/READOUT_GOVERNANCE_AND_ANTI_PATCH_ILLUSION_STAGE1.md",
+    "outputs/stage1_global_overview_farther_scale_n224_sign_aware_gate_fallback_candidate/STAGE1_GLOBAL_OVERVIEW_FARTHER_SCALE_N224_SIGN_AWARE_GATE_FALLBACK_CANDIDATE_REPORT.md",
+    "outputs/stage1_global_overview_farther_scale_n224_sign_aware_gate_fallback_candidate/stage1_global_overview_farther_scale_n224_sign_aware_gate_fallback_candidate_analysis.json",
+    "outputs/stage1_global_overview_farther_scale_n224_harder_nuisance_sign_aware_gate_fallback_candidate/STAGE1_GLOBAL_OVERVIEW_FARTHER_SCALE_N224_HARDER_NUISANCE_SIGN_AWARE_GATE_FALLBACK_CANDIDATE_REPORT.md",
+    "outputs/stage1_global_overview_farther_scale_n224_harder_nuisance_sign_aware_gate_fallback_candidate/stage1_global_overview_farther_scale_n224_harder_nuisance_sign_aware_gate_fallback_candidate_analysis.json"
+  ]
+}
